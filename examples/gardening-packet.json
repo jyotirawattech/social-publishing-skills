@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "brief": {
+    "niche": "community gardening",
+    "niche_origin": "user",
+    "audience": "new balcony gardeners",
+    "voice": "calm and practical",
+    "goal": "share a reusable observation log"
+  },
+  "action": {
+    "platform": "x",
+    "kind": "post",
+    "account": "FICTIONAL_DEMO_ACCOUNT",
+    "destination": "https://x.com/fictional_demo",
+    "parent_url": null,
+    "text": "Fictional workshop example: keep a small plant log with the date, light, watering and one observation. Change one condition at a time so you can see what changed."
+  },
+  "evidence": [
+    {
+      "kind": "synthetic",
+      "label": "Fictional workshop example",
+      "reference": "Repository examples/README.md; not a real account or outcome"
+    }
+  ],
+  "review": {
+    "facts_checked": true,
+    "privacy_checked": true,
+    "rules_checked": true,
+    "duplicates_checked": true
+  },
+  "approval": {
+    "state": "not_requested",
+    "digest": null
+  },
+  "delivery": {
+    "state": "draft"
+  }
+}

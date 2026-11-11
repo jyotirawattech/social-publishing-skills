@@ -1,0 +1,10 @@
+# Keep real inputs, authorization history and credentials private.
+.local/
+private/
+receipts/
+packets/
+.env
+.env.*
+*.log
+__pycache__/
+*.py[cod]
