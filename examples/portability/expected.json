@@ -1,0 +1,77 @@
+{
+  "fresh_and_reviewed_choices": [
+    {
+      "niche": "engineering",
+      "fresh": {
+        "status": "HOLD",
+        "issues": [
+          "review_required_duplicates_checked",
+          "review_required_facts_checked",
+          "review_required_privacy_checked",
+          "review_required_rules_checked"
+        ]
+      },
+      "fictionally_reviewed": {
+        "status": "REVIEW_PACKET_COMPLETE",
+        "issues": []
+      }
+    },
+    {
+      "niche": "gardening",
+      "fresh": {
+        "status": "HOLD",
+        "issues": [
+          "review_required_duplicates_checked",
+          "review_required_facts_checked",
+          "review_required_privacy_checked",
+          "review_required_rules_checked"
+        ]
+      },
+      "fictionally_reviewed": {
+        "status": "REVIEW_PACKET_COMPLETE",
+        "issues": []
+      }
+    },
+    {
+      "niche": "teaching",
+      "fresh": {
+        "status": "HOLD",
+        "issues": [
+          "review_required_duplicates_checked",
+          "review_required_facts_checked",
+          "review_required_privacy_checked",
+          "review_required_rules_checked"
+        ]
+      },
+      "fictionally_reviewed": {
+        "status": "REVIEW_PACKET_COMPLETE",
+        "issues": []
+      }
+    }
+  ],
+  "distinct_payload_digests": true,
+  "previous_declared_approval": {
+    "status": "APPROVAL_DECLARED_NOT_VERIFIED",
+    "issues": []
+  },
+  "copied_approval_after_context_switch": {
+    "status": "HOLD",
+    "issues": [
+      "approval_digest_mismatch"
+    ]
+  },
+  "missing_user_choices": {
+    "status": "HOLD",
+    "issues": [
+      "user_input_required_niche",
+      "user_input_required_voice"
+    ]
+  },
+  "unknown_delivery": {
+    "status": "HOLD",
+    "issues": [
+      "unknown_outcome_reconcile_before_retry"
+    ]
+  },
+  "publishes": false
+}

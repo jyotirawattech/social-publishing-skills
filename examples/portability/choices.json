@@ -1,0 +1,71 @@
+[
+  {
+    "brief": {
+      "niche": "engineering",
+      "niche_origin": "user",
+      "audience": "developers reviewing an incident exercise",
+      "voice": "direct and explicit",
+      "goal": "share a template for recording observations"
+    },
+    "action": {
+      "platform": "x",
+      "kind": "post",
+      "account": "fictional-engineering-choice",
+      "destination": "https://x.com/__offline_fixture_engineering",
+      "text": "Fictional incident exercise: write down the change, when it happened, and the next thing you observed. Leave the observation time blank if you did not see it."
+    },
+    "evidence": [
+      {
+        "kind": "synthetic",
+        "label": "Incident exercise card",
+        "reference": "Record change time and observed time separately. A missing observation stays blank."
+      }
+    ]
+  },
+  {
+    "brief": {
+      "niche": "gardening",
+      "niche_origin": "user",
+      "audience": "people growing seedlings in trays",
+      "voice": "patient and practical",
+      "goal": "offer a way to compare two seedling trays"
+    },
+    "action": {
+      "platform": "x",
+      "kind": "post",
+      "account": "fictional-gardening-choice",
+      "destination": "https://x.com/__offline_fixture_gardening",
+      "text": "Fictional seed tray example: label each tray and note how many seedlings you see on the same day. If a tray was missed, leave that count blank."
+    },
+    "evidence": [
+      {
+        "kind": "synthetic",
+        "label": "Seed tray worksheet",
+        "reference": "Compare labelled trays on one date. Mark missed counts as missing."
+      }
+    ]
+  },
+  {
+    "brief": {
+      "niche": "teaching",
+      "niche_origin": "user",
+      "audience": "teachers planning a recap",
+      "voice": "short and collegial",
+      "goal": "share one prompt for the end of a lesson"
+    },
+    "action": {
+      "platform": "x",
+      "kind": "post",
+      "account": "fictional-teaching-choice",
+      "destination": "https://x.com/__offline_fixture_teaching",
+      "text": "Fictional lesson example: end by asking which step a learner could show a classmate and which step they would like to see again."
+    },
+    "evidence": [
+      {
+        "kind": "synthetic",
+        "label": "Lesson recap card",
+        "reference": "Ask for one step to explain and one step to revisit."
+      }
+    ]
+  }
+]
