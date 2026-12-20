@@ -39,6 +39,12 @@ gardening and teaching drafts start fresh, or when a copied packet carries
 an old approval into a changed context. The [portability rehearsal](examples/portability/README.md)
 includes the inputs, the observed decisions and the command to verify them.
 
+## Compare two draft revisions
+
+Use the offline packet comparator to list changed review sections without
+printing draft text or evidence values. The worked example changes the draft
+and its evidence. [Run the fictional comparison](examples/packet-comparison/README.md).
+
 ## Publication and retries
 
 Importing instructions never imports the original operator’s permissions, account, schedule, audience, quotas or source history. Recheck current platform/community rules and the exact account and destination before any permitted action. Platform permission and user authorization are separate. If an outcome is unknown, reconcile the same target before retrying. Drafted, locally checked, tool-returned and publicly verified are separate states. No engagement/monetization/hiring or account-safety results are promised.
