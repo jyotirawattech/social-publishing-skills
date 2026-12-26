@@ -45,6 +45,13 @@ Use the offline packet comparator to list changed review sections without
 printing draft text or evidence values. The worked example changes the draft
 and its evidence. [Run the fictional comparison](examples/packet-comparison/README.md).
 
+## Find the next review step
+
+Run `python3 scripts/review_next.py packet.json` to see which blocker needs
+attention first. The command retains the checker’s status and every issue.
+In the fictional example, it flags uncertain delivery for reconciliation before
+reviewing other blockers. [Run the worked example](examples/review-next/README.md).
+
 ## Publication and retries
 
 Importing instructions never imports the original operator’s permissions, account, schedule, audience, quotas or source history. Recheck current platform/community rules and the exact account and destination before any permitted action. Platform permission and user authorization are separate. If an outcome is unknown, reconcile the same target before retrying. Drafted, locally checked, tool-returned and publicly verified are separate states. No engagement/monetization/hiring or account-safety results are promised.
